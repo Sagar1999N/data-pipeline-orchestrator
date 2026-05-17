@@ -90,7 +90,4 @@ public class ProcessingLog {
 				+ ", silverCount=" + silverCount + ", goldCount=" + goldCount + ", errorMessage=" + errorMessage + "]";
 	}
 
-    // Getters & Setters (use Lombok or generate manually)
-    // For brevity, shown without — but include them!
-    
 }

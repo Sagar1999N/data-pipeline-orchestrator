@@ -9,8 +9,8 @@ import org.springframework.stereotype.Service;
 public class SparkJobRunner {
 
 	private static final String SPARK_HOME = System.getenv("SPARK_HOME");
-	private static final String SPARK_JOB_JAR = "C:\\Code_Base_P\\brazilian\\brazilian-ecommerce-analytics\\target\\brazilian-ecommerce-analytics-1.0.0.jar";// /home/ubuntu/spark-jobs.jar"; // ← UPDATE PATH
-
+//	private static final String SPARK_JOB_JAR = "C:\\Code_Base_P\\brazilian\\brazilian-ecommerce-analytics\\target\\brazilian-ecommerce-analytics-1.0.0.jar";// /home/ubuntu/spark-jobs.jar"; // ← UPDATE PATH
+	private static final String SPARK_JOB_JAR = "C:\\Code_Base_P\\BDPETE\\brazilian-ecommerce-analytics\\target\\brazilian-ecommerce-analytics-1.0.0.jar";
 	static {
 		if (SPARK_HOME == null) {
 			throw new IllegalStateException("SPARK_HOME environment variable not set");
